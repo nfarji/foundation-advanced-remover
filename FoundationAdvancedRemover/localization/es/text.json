@@ -1,0 +1,16 @@
+{
+	"": {
+		"TALA_ZONA_NAME": "Despejar árboles",
+		"TALA_ZONA_DESC": "Pintá un área: los árboles que quedan adentro desaparecen en unos segundos. No dan madera y no se puede deshacer.",
+		"TALA_PIEDRA_NAME": "Despejar piedra",
+		"TALA_PIEDRA_DESC": "Pintá un área: las piedras sueltas que quedan adentro desaparecen en unos segundos. No dan piedra y no se puede deshacer.",
+		"TALA_HIERRO_NAME": "Despejar hierro",
+		"TALA_HIERRO_DESC": "Pintá un área: las rocas de hierro que quedan adentro desaparecen en unos segundos. No dan hierro y no se puede deshacer.",
+		"TALA_BAYAS_NAME": "Despejar bayas",
+		"TALA_BAYAS_DESC": "Pintá un área: las matas de bayas que quedan adentro se esconden y nadie las cosecha. Si borrás la pintura, vuelven.",
+		"TALA_ARBUSTOS_NAME": "Despejar arbustos",
+		"TALA_ARBUSTOS_DESC": "Pintá un área: los arbustos y flores de adorno que quedan adentro se esconden. Si borrás la pintura, vuelven.",
+		"TALA_TODO_NAME": "Despejar todo",
+		"TALA_TODO_DESC": "Pintá un área: los árboles, las piedras y el hierro que quedan adentro desaparecen para siempre y no dan recursos. Las bayas, los arbustos y las flores se esconden hasta que borres la pintura."
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"": {
+		"TALA_ZONA_NAME": "Clear Trees",
+		"TALA_ZONA_DESC": "Paint an area: the trees inside disappear in a few seconds. They give no wood and it cannot be undone.",
+		"TALA_PIEDRA_NAME": "Clear Stone",
+		"TALA_PIEDRA_DESC": "Paint an area: the loose rocks inside disappear in a few seconds. They give no stone and it cannot be undone.",
+		"TALA_HIERRO_NAME": "Clear Iron",
+		"TALA_HIERRO_DESC": "Paint an area: the loose iron rocks inside disappear in a few seconds. They give no iron and it cannot be undone.",
+		"TALA_BAYAS_NAME": "Clear Berries",
+		"TALA_BAYAS_DESC": "Paint an area: the berry bushes inside are hidden and nobody gathers them. Erase the paint to bring them back.",
+		"TALA_ARBUSTOS_NAME": "Clear Bushes",
+		"TALA_ARBUSTOS_DESC": "Paint an area: the decorative bushes and flowers inside are hidden. Erase the paint to bring them back.",
+		"TALA_TODO_NAME": "Clear All",
+		"TALA_TODO_DESC": "Paint an area: trees, loose rocks and iron inside disappear for good, giving no resources. Berries, bushes and flowers are hidden until you erase the paint."
+	}
+}
