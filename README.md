@@ -19,6 +19,10 @@ FAR adds six buttons to the game's PAINT menu. Pick what you want gone, paint, a
 
 <a href="images/clear_all.jpg"><img src="images/clear_all.jpg" width="720" alt="A painted area cleared with Clear All, and the six buttons in the PAINT menu"></a>
 
+<a href="images/trees.jpg"><img src="images/trees.jpg" width="720" alt="An area cleared with Clear Trees only: the bushes and flowers stay"></a>
+
+*Clear Trees only: the bushes and flowers stay.*
+
 ## How it works
 
 - **Trees, rocks and iron** are removed for good. They give no resources and it cannot be undone.
@@ -33,6 +37,8 @@ FAR adds six buttons to the game's PAINT menu. Pick what you want gone, paint, a
 ## Making a path through a forest
 
 Don't use the smallest brush: start from the smallest size and go up 3 steps. Trees are removed by their trunk, so with a thinner stroke the crowns on both sides still cover the ground.
+
+<a href="images/forest_line.jpg"><img src="images/forest_line.jpg" width="720" alt="A thin line painted across a forest"></a>
 
 <a href="images/forest_path.jpg"><img src="images/thumbs/forest_path.jpg" alt="A path cleared through a forest"></a>
 
